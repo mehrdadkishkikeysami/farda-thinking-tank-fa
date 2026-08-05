@@ -30,7 +30,7 @@
 به زودی...
 
 ## تماس با ما
-- کانال تلگرام: [https://t.me/Ham_andishi_farda]
+- کانال تلگرام: [https://t.me/farda_andish]
 - در آینده: صفحه اینستاگرام و کانال یوتوب در اینجا قرار میگیرد.
 - مخزن انگلیسی: [https://github.com/mehrdadkishkikeysami/farda-thinking-tank-en]
 !
